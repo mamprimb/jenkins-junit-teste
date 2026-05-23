@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 import static io.restassured.RestAssured.*;
 import static org.hamcrest.Matchers.*;
 
-public class PetstoreTeste {
+public class PetstoreTest {
 
     @BeforeAll
     static void setup() {
